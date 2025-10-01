@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster - Gestor de Tareas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 TaskMaster</h1>
+            <p>Tu gestor de tareas personal</p>
+        </header>
+
+        <div class="task-form">
+            <input type="text" id="taskInput" placeholder="Escribe una nueva tarea...">
+            <button onclick="addTask()">Agregar Tarea</button>
+        </div>
+
+        <div class="filters">
+            <button onclick="filterTasks('all')">Todas</button>
+            <button onclick="filterTasks('pending')">Pendientes</button>
+            <button onclick="filterTasks('completed')">Completadas</button>
+        </div>
+
+        <ul id="taskList" class="task-list">
+            <!-- Las tareas se agregarán aquí dinámicamente -->
+        </ul>
+
+        <div class="stats">
+            <span id="taskCount">Total: 0 tareas</span>
+            <button onclick="clearCompleted()">Limpiar Completadas</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
